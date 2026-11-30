@@ -7,6 +7,15 @@ sidebar:
 
 New features and improvements in each Jabali Studio release, newest first. Studio tells you when a new version is available; see [Update Jabali Studio](/docs/studio/install/#update-jabali-studio). For announcements as they happen, see [Product updates](https://www.jabali.ai/product-updates/) on jabali.ai.
 
+## v0.30.0-beta (November 25, 2026)
+
+- **Import existing projects**: bring a Godot, Vite web or plain HTML game into Studio from a folder, a ZIP or TAR archive, or a Git repository that doesn't need a sign-in, then keep building with Bali. See [Import an existing project](/docs/studio/open-a-project/#import-an-existing-project).
+- **Multiple threads with Bali**: each project can now have several conversations with Bali. Start a **New thread** without losing the old one, then rename, archive, restore and switch between threads. New threads get a title automatically. See [Work in multiple threads](/docs/studio/bali/#work-in-multiple-threads).
+- **Play in your browser**: the run button in the toolbar now offers **Run in browser** as well as **Run in new window**, so you can test on a bigger screen while you keep building. See [Play in your browser or a separate window](/docs/studio/playtest/#play-in-your-browser-or-a-separate-window).
+- **Target Polycount** for 3D models now follows the **Mesh Type** you pick: up to 300,000 for **Standard**, and up to 30,000 for **Smart Topology** and **Lowpoly**. See [3D model settings](/docs/studio/assets/3d-models/#settings).
+- A **Thanksgiving** seasonal theme, on by default in the US during Thanksgiving week. Elsewhere, turn it on in **Settings → Appearance**.
+- Fixes: unsaved script edits are kept when files change outside Studio, publishing and project loading are more reliable, and error messages are more helpful.
+
 ## v0.29.1-beta (November 11, 2026)
 
 - **New 3D models never overwrite existing ones.** If a model with the same name already exists, Studio saves the new one under the next free name, such as `chest-1`. See [Models with the same name](/docs/studio/assets/3d-models/#models-with-the-same-name).
