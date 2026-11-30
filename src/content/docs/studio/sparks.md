@@ -47,7 +47,7 @@ For other errors in the chat, see [When a request is interrupted](/docs/studio/b
 - **Lower the reasoning effort** for simple edits and questions.
 - **Keep tasks focused.** [Medium-sized tasks](/docs/studio/prompting/#aim-for-medium-sized-tasks) avoid wasted work on changes you'll undo.
 - **Reuse before you regenerate.** For skyboxes, Bali picks from a ready-made library instead of generating from scratch. For other assets, edit an existing one when you can.
-- **Start a fresh thread when a conversation gets very long.** Long histories make every request bigger. Click **Reset Thread** at the top of Bali's panel, then summarize where you are.
+- **Start a fresh thread when a conversation gets very long.** Long histories make every request bigger. Click **+** (**New thread**) at the top of Bali's panel, then summarize where you are.
 
 :::note
 Jabali regularly improves efficiency across its products. In August 2026, an update cut Spark usage for many workflows, by up to 75% for some, with nothing for you to do.
