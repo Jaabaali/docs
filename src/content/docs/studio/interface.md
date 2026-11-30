@@ -39,7 +39,8 @@ The controls around the chat box:
 | ------------------------------- | --------------------------------------------------------------------------------------------- |
 | **+**                           | **Attach files**, **Add MCP server**, **Add agent skill** or **Take screenshot** of the preview |
 | **Model chip** (next to **+**)  | Change the **Model**, **Behavior** and **Reasoning** for this project                          |
-| **Reset Thread** (top of panel) | Clear the chat history and start a fresh conversation. Your project isn't affected.            |
+| **Thread menu** (top of panel)  | Switch between your conversations with Bali. See [Work in multiple threads](/docs/studio/bali/#work-in-multiple-threads). |
+| **New thread** (**+** next to the thread menu) | Start a fresh conversation. Your earlier threads and your project aren't affected. |
 | **Report** (bug icon)           | Send a bug report or feedback to the Jabali team                                               |
 
 Learn more in [Using Bali](/docs/studio/bali/), [Attachments](/docs/studio/attachments/) and [Models and behavior](/docs/studio/models-and-behavior/).
@@ -131,7 +132,7 @@ The toolbar in the top-right corner has these controls:
 | ------------------------------- | ---------------------------------------------------------------------------------- |
 | **View version history**        | See every change and restore an earlier version. See [Version history](/docs/studio/version-history/). |
 | **Open Project Settings**       | Game details, plugins and AI settings for this project. See [Settings](/docs/studio/settings/). |
-| **Run in new window**           | Playtest your game in a separate window. See [Playtest your game](/docs/studio/playtest/). |
+| **Run in browser** / **Run in new window** | Playtest your game in your web browser, or click the arrow and choose **Run in new window** for a separate Studio window. See [Play in your browser or a separate window](/docs/studio/playtest/#play-in-your-browser-or-a-separate-window). |
 | **Reload** / **Rebuild**        | Restart the preview, or rebuild it with your latest changes. Click the arrow to switch. See [Reload or rebuild](/docs/studio/playtest/#reload-or-rebuild). |
 | **Publish**                     | Open the publish dialog. See [Publish your game](/docs/studio/publish/). |
 

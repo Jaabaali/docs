@@ -45,7 +45,24 @@ You can use Bali to:
 - Click **+** to **Attach files**, **Add MCP server**, **Add agent skill** or **Take screenshot** of the game preview. You can also drag files straight onto the panel.
 - Click the model chip next to **+** to change the **Model**, **Behavior** and **Reasoning** Bali uses for this project. See [Models and behavior](/docs/studio/models-and-behavior/).
 - After each reply, Bali suggests next steps as buttons under the chat. Click one to send it.
-- At the top of the panel, **Reset Thread** clears the conversation and starts fresh, and **Report** sends a bug report to the Jabali team.
+- At the top of the panel, the thread menu shows which conversation you're in, and the **+** next to it starts a **New thread**. See [Work in multiple threads](#work-in-multiple-threads).
+- **Report** (the bug icon) sends a bug report to the Jabali team.
+
+## Work in multiple threads
+
+Each project can have several conversations with Bali, called threads. Start a new thread for a new task without losing the conversation you had before, and switch back to it at any time. Starting or switching threads doesn't change your project.
+
+The thread menu (**Switch threads**) at the top of Bali's panel shows the title of the thread you're in. New threads get a title automatically, and a name you choose yourself always takes priority.
+
+- **Start a new thread**: click **+** (**New thread**) next to the thread menu.
+- **Switch threads**: click the thread menu and choose a thread. Each one shows when it was last used and how many messages it has.
+- **Rename a thread**: in the thread menu, click **⋯** next to the thread and choose **Rename**. Enter a **Thread title** of up to 100 characters and click **Save**.
+- **See thread details**: click **⋯** and choose **Details** to see when the thread was created, when it was last active, how many messages it has, and the model and behavior it uses.
+- **Archive a thread**: click **⋯** and choose **Archive** to hide it from the list. To bring it back, open the **Archived** tab in the thread menu, click **⋯** and choose **Restore**.
+
+While Bali is working on a request, wait for it to finish before you start or switch threads.
+
+<!-- TODO screenshot: Bali's thread menu open, showing the Threads and Archived tabs, the New thread button and a list of threads -->
 
 ## Approving Bali's actions
 
@@ -117,7 +134,7 @@ If the chat stopped because you ran out of Sparks, see [When you reach your limi
 - Bali can't access unpublished Jabali Web-only drafts. Load them in Studio first.
 - Regenerating assets can take longer than text edits.
 - Some AI models can't see images. Studio warns you if the selected model can't read an image you've attached.
-- In very long conversations, Bali may run out of room for context. If that happens, click **Reset thread** and summarize where you are.
+- In very long conversations, Bali may run out of room for context. If that happens, start a [new thread](#work-in-multiple-threads) and summarize where you are.
 
 ## Use cases
 

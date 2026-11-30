@@ -24,6 +24,10 @@ After you sign in, click **Your Projects**. Your games from Jabali Web that can 
 
 Yes. Click the game in your library and choose **Proceed with Jabali Studio**. Once imported, you can't edit the game in FriendJam anymore. See [Open a FriendJam game](/docs/studio/open-a-project/#open-a-friendjam-game).
 
+### Can I import a game I started outside Jabali Studio?
+
+Yes. Click **Import project** on the home screen to bring in a Godot project, a Vite web project or a plain HTML game from a folder, a ZIP or TAR archive, or a Git repository that doesn't need a sign-in. See [Import an existing project](/docs/studio/open-a-project/#import-an-existing-project).
+
 ### What does it mean when a project is archived?
 
 An archived project is read-only. Nothing is deleted. Open it and choose **Unarchive and edit**, or use **Unarchive project** in the project card's **⋮** menu. See [Archive a project](/docs/studio/open-a-project/#archive-a-project).
@@ -74,7 +78,7 @@ Click **+** under the chat box and choose **Attach files**, or drag the file ont
 
 ### How do I test my game in Jabali Studio?
 
-Use the **Preview** tab to play inside Studio, or click **Run in new window** in the toolbar to playtest in a separate window. You can preview from the start or jump to a specific scene. See [Playtest your game](/docs/studio/playtest/).
+Use the **Preview** tab to play inside Studio, or click **Run in browser** in the toolbar to playtest in your web browser. To use a separate Studio window instead, choose **Run in new window** from the same button's menu. You can preview from the start or jump to a specific scene. See [Playtest your game](/docs/studio/playtest/).
 
 ### How do I see what my game looks like on a phone?
 

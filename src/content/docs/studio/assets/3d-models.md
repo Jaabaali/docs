@@ -28,10 +28,12 @@ Generating a model never overwrites one you already have. If a model, its previe
 | --------------------------- | ----------------------------------------------------------------------------------------------- |
 | **Art Style**               | **Realistic** or **Sculpture**                                                                  |
 | **Mesh Type**               | **Standard**, **Smart Topology** or **Lowpoly**                                                 |
-| **Target Polycount**        | How detailed the mesh is. Standard mesh only.                                                   |
+| **Target Polycount**        | How detailed the mesh is: 100 to 300,000 for **Standard**, or 100 to 30,000 for **Smart Topology** and **Lowpoly**. If you switch **Mesh Type**, Studio adjusts the number to fit the new range. |
 | **Should Remesh**           | Rebuilds the mesh with cleaner geometry. Standard mesh only.                                    |
 | **Pose Mode (Characters)**  | None, **A-pose** or **T-pose**. Use a pose for characters you plan to rig.                      |
 | **Model Format**            | **GLB** (the default), FBX, OBJ, STL, USDZ or 3MF                                               |
+
+If you change **Mesh Type**, **Target Polycount** or **Should Remesh** after a preview is ready, click **Generate** again to make a new preview with the new settings.
 
 :::tip[Which format should I use?]
 Stick with **GLB** unless you need something else. It works in both Godot and web projects, and it's the format used for rigging and animation.

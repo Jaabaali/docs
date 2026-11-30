@@ -81,7 +81,7 @@ When this happens, it's fine to reset the chat and explain the problem from a ne
 
 ### How to reset your approach
 
-1. Reset the chat: click **Reset Thread** at the top of Bali's panel. This clears the conversation but doesn't change your project.
+1. Start a fresh conversation: click **+** (**New thread**) at the top of Bali's panel. This doesn't change your project, and you can switch back to the old thread later. See [Work in multiple threads](/docs/studio/bali/#work-in-multiple-threads).
 2. Summarize the current issue.
 3. Include what you've already tried.
 4. Explain the desired outcome.
