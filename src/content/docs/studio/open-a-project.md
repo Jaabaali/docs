@@ -1,6 +1,6 @@
 ---
 title: Open and manage projects in Jabali Studio
-description: Open games from Jabali Studio, Jabali Web or FriendJam, archive projects you're not working on, and free up disk space by removing local copies.
+description: Open games from Jabali Web or FriendJam, import projects you started elsewhere, archive projects you're not using, and free up disk space.
 sidebar:
   label: Open and manage projects
 ---
@@ -40,6 +40,27 @@ Once you import a game into Jabali Studio, you can't edit it in FriendJam anymor
 :::
 
 To check how the game looks on FriendJam, choose **FriendJam Mobile** in the preview's **Dimensions** menu.
+
+## Import an existing project
+
+Already started a game somewhere else? Import it into Jabali Studio and keep building it with Bali. Studio can import Godot projects, Vite web projects and plain HTML games.
+
+1. On the home screen, click **Import project**.
+2. Under **Source**, choose where the project is:
+   - **Local folder**: click **Choose folder** and select the project folder.
+   - **ZIP or TAR archive**: click **Choose archive** and select the file.
+   - **Git repository**: paste the repository's address into **HTTPS Git URL (no sign-in)**. Only repositories you can download without signing in work, such as public ones.
+3. Enter a **Project name**.
+4. Leave **Engine** on **Detect automatically**, or choose **Godot**, **Web** or **Phaser** yourself.
+5. Click **Import project**. Studio shows its progress, then opens your new project.
+
+<!-- TODO screenshot: the Import existing project dialog with the Source, Project name and Engine fields -->
+
+Studio copies your files into a new project, so the original stays as it was. Dependencies and symbolic links aren't imported. Studio also sets up supported web projects so you can [publish](/docs/studio/publish/) them.
+
+When you import from Git, you can keep the project's past commits by selecting **Include commit history from the default branch (may contain old secrets)**. Old commits can still contain passwords or keys that were removed later, so only include the history if you know it's clean.
+
+If an import fails, Studio shows what went wrong. Click **Retry import** to pick up where it stopped, or **Start another import** to discard it and begin again. You can retry while Studio is still open.
 
 ## Archive a project
 
