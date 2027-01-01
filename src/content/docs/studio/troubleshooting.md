@@ -31,6 +31,24 @@ Go back to the home screen to reload your library, and make sure you're signed i
 
 Rebuild the game (choose **Rebuild** from the preview button in the toolbar), and make sure your scripts and scenes don't have errors. Check the logs below the preview and click **Ask Bali** to have Bali look at an error. For Godot projects, if the build failed, click **Diagnose with Bali**. See [Playtest your game](/docs/studio/playtest/).
 
+## A project won't open
+
+If Studio shows a project-opening error, read the message and use one of the recovery options:
+
+1. Click **Reload Project** to try opening it again.
+2. If it still fails, click **Report Issue** to send the error details.
+3. Click **Back to Home** to return to your project list.
+
+:::caution[Resetting deletes local files]
+If you also see **Reset Repository**, do not treat it as another reload. It deletes local project files and replaces them with the remote version. Save any local work elsewhere before considering this option; the reset cannot be undone.
+:::
+
+<!-- TODO screenshot: the project-opening error with Reload Project, Report Issue and Back to Home -->
+
+## Studio cannot start
+
+If the **Jabali Studio could not start** dialog offers **Download Installer**, use it to open the download page. See [If Studio cannot start](/docs/studio/install/#if-studio-cannot-start) for the installation steps.
+
 ## The game crashed while Bali was working
 
 It's probably not broken. If you test while Bali is still editing files, you may be running a half-finished change. Wait until Bali finishes, then rebuild and test again. If it still crashes, ask Bali to look at the logs. [Watch at 12:43](https://youtu.be/tvKLPOiFMBM?t=763)
@@ -50,7 +68,7 @@ Bali can get stuck in a loop, changing the same file or suggesting the same fix 
 
 ## Bali says the conversation is too long
 
-Click **Reset thread**, then briefly summarize what you're working on. Resetting clears the chat history but doesn't change your project.
+Click **+** (**New thread**), then briefly summarize what you're working on. Your project and earlier conversations stay available. See [Work in multiple threads](/docs/studio/bali/#work-in-multiple-threads).
 
 ## Bali shows an error or stops mid-reply
 
@@ -62,7 +80,7 @@ Some AI models can't read images. Studio shows a warning on the image when the s
 
 ## You ran out of Sparks
 
-Bali pauses and shows that you've reached your usage limit. Wait for your usage to refresh, or upgrade your plan in **Settings → Billing**. When Sparks are available again, click **Continue** to resume the request that was interrupted. See [Sparks and usage](/docs/studio/sparks/).
+Bali shows a usage-limit notice. Check **Settings → Billing** for your usage and refresh information. Once more Sparks are available, use **Retry**, or **Continue** if that is the action shown. See [Sparks and usage](/docs/studio/sparks/).
 
 ## Report a bug
 

@@ -14,6 +14,8 @@ After you sign in, Jabali Studio lists the games in your account that you can op
 1. From the start screen, click any game in your library.
 2. Your game opens in Studio. The first time you open a game on a computer, Studio downloads its files, which can take a moment.
 
+If the project cannot open, see [A project won't open](/docs/studio/troubleshooting/#a-project-wont-open) for the **Reload Project**, **Report Issue** and **Back to Home** options.
+
 ![A project opened in Jabali Studio, with Bali's project summary on the left and the game preview on the right](../../../assets/studio/project-opened-in-studio.webp)
 
 Icons on a project card tell you more:
@@ -61,6 +63,16 @@ Studio copies your files into a new project, so the original stays as it was. De
 When you import from Git, you can keep the project's past commits by selecting **Include commit history from the default branch (may contain old secrets)**. Old commits can still contain passwords or keys that were removed later, so only include the history if you know it's clean.
 
 If an import fails, Studio shows what went wrong. Click **Retry import** to pick up where it stopped, or **Start another import** to discard it and begin again. You can retry while Studio is still open.
+
+### Check an imported game's details
+
+After a successful import, Studio generates the game's description and artwork in the background. Your project still opens if that generation fails.
+
+:::caution[Wait before editing generated details]
+Wait for the description and artwork to finish generating before editing or saving those details. A late generation result can replace saved changes.
+:::
+
+Before you publish, review **Name**, **Description** and **Version** in **Publish Game**. **Poster** and **App icon** are optional. See [Publish an imported game](/docs/studio/publish/#publish-an-imported-game).
 
 ## Archive a project
 

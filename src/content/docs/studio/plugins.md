@@ -18,9 +18,11 @@ Plugins are available for [Godot projects](/docs/studio/engines/#godot-projects)
 
 Or just ask Bali: *"Install a plugin that adds a dialogue system"* or *"Is there a plugin for camera shake?"* Bali can list, check, explain, install and reinstall plugins for you.
 
+Installation status stays visible when you leave **Game Settings** and return. Wait for the current installation to finish before installing another plugin in the same project. This also applies to **Reinstall** and **Update**.
+
 ## What each plugin page tells you
 
-Every catalog plugin comes with guidance written for both you and Bali:
+Plugin details show the guidance available for that plugin. Some sections may be absent; you can still read the remaining details:
 
 | Section                    | What's in it                                                           |
 | -------------------------- | ---------------------------------------------------------------------- |

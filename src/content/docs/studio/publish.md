@@ -20,6 +20,12 @@ Publishing puts your game online on Jabali, where anyone with the link can play 
 
 <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/Er8g4jMJa9Q?start=4748&amp;end=4883" title="Video: Why to publish often, and the publish dialog" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
+## Publish an imported game
+
+Studio generates an imported game's description and artwork in the background. Wait for that work to finish before editing or saving the details: a late result can replace saved changes.
+
+You can publish without a **Poster** or **App icon**. Check that **Name**, **Description** and a valid **Version** are filled in, even if artwork generation did not finish successfully. See [Check an imported game's details](/docs/studio/open-a-project/#check-an-imported-games-details).
+
 ## Publish dialog fields
 
 | Field                   | Required | What to enter                                                                                   |
@@ -29,6 +35,7 @@ Publishing puts your game online on Jabali, where anyone with the link can play 
 | **Description**         | Yes      | A short pitch that tells players what the game is about.                                        |
 | **Release Notes**       | No       | What changed in this version. Bali can draft these from the changes since your last version.    |
 | **Poster**              | No       | The cover image players see first. Studio uses a default poster until you generate one.         |
+| **App icon**            | No       | An icon for your game. Missing artwork does not prevent publishing.                             |
 
 ### Let Bali write it for you
 

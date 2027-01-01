@@ -40,9 +40,20 @@ Studio checks for updates while it's running. When a new version is available, a
 1. Click **Update** to download the new version. A progress bar shows the download.
 2. Click **Quit and Install** to restart into the new version. If you'd rather keep working, the update installs automatically the next time you quit Studio.
 
-On Mac, you can also check at any time from the app menu: **Jabali Studio → Check for Updates...**. If your version is too old to keep working, Studio asks you to update before you continue.
+You can also check at any time from the app menu:
+
+- On Mac, choose **Jabali Studio → Check for Updates...**.
+- On Windows, click **Open application menu** in the title bar, then choose **Help → Check for Updates...**.
+
+If your version is too old to keep working, Studio asks you to update before you continue.
 
 See [What's new](/docs/studio/whats-new/) for what changed in each release.
+
+### If Studio cannot start
+
+If the **Jabali Studio could not start** dialog offers **Download Installer**, click it to open the download page, then follow the installation steps for your operating system. **Quit** closes Jabali Studio.
+
+If Studio still cannot start after reinstalling, [contact support](/docs/support/) with the message shown in the dialog.
 
 ## Next step
 

@@ -23,14 +23,16 @@ Open **Settings → Billing**. The **Plan & Billing** panel shows:
 - When your usage refreshes (**Usage refreshes on…**)
 - An **Upgrade Plan** button if you need more
 
+The panel shows a usage cap when your plan has one. Refresh information may appear as **Usage refreshes on** or **Estimated refresh:**, depending on the information available for your account.
+
 ## When you reach your limit
 
-If you run out of Sparks, Bali's chat shows *"You've reached your Bali usage limit"* and pauses until more are available. You can:
+If a request cannot continue because you have run out of Sparks, Bali shows a usage-limit notice. Check your balance and refresh information in **Settings → Billing**. You can:
 
 - **Wait for your usage to refresh** on the date shown in **Settings → Billing**.
 - **Upgrade your plan** from **Settings → Billing**.
 
-While the chat is paused, Studio keeps checking whether your Sparks are back. As soon as they are, Bali shows **Additional Sparks are now available.** Then either:
+The action depends on the notice shown. If it offers **Retry**, use it after more Sparks are available. If you see **Additional Sparks are now available.**, either:
 
 - Click **Continue** to resume the request that was interrupted.
 - Type a different message and send it instead.
@@ -55,5 +57,5 @@ Jabali regularly improves efficiency across its products. In August 2026, an upd
 
 ## Related questions
 
-- **What if a conversation gets too long?** If Bali shows that the conversation exceeded the model's context window, click **Reset thread** to continue. Your project files aren't affected, only the chat history.
+- **What if a conversation gets too long?** Start a **New thread** and summarize what you're working on. Your project files and earlier conversations stay available. See [Work in multiple threads](/docs/studio/bali/#work-in-multiple-threads).
 - **Do Sparks roll over?** Check your plan details in **Settings → Billing** or on [jabali.ai](https://jabali.ai).

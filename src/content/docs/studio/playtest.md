@@ -52,6 +52,8 @@ For Godot projects, a banner tells you when **Build is out of date**. Click **Re
 
 In web projects, if the preview can't start, you see **Unable to start the preview. Please try again.** Click **Retry** to rebuild and try again.
 
+If a Godot preview fails to load, first [update Jabali Studio](/docs/studio/install/#update-jabali-studio) to get the preview-loading fixes, then rebuild. If it still fails, check the logs and follow [The playtest is stuck or won't load](/docs/studio/troubleshooting/#the-playtest-is-stuck-or-wont-load).
+
 ## Read the logs
 
 Open the logs below the preview to see what your game is printing while it builds and runs. Click **Ask Bali** in the logs to have Bali look at an error.

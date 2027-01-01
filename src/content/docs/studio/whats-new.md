@@ -7,6 +7,27 @@ sidebar:
 
 New features and improvements in each Jabali Studio release, newest first. Studio tells you when a new version is available; see [Update Jabali Studio](/docs/studio/install/#update-jabali-studio). For announcements as they happen, see [Product updates](https://www.jabali.ai/product-updates/) on jabali.ai.
 
+## v0.30.3-beta (December 18, 2026)
+
+- **New image models**: choose **GPT Image 2.6 Flare**, the default image model, or **GPT Image 2.6 Sunburst**. The 2.5 models remain under **Legacy Models**. See [Image models](/docs/studio/assets/images/#image-models).
+- **More image sizes**: Nano Banana models offer square, portrait and landscape presets. Actual output dimensions may vary. See [Sizes and options by model](/docs/studio/assets/images/#sizes-and-options-by-model).
+- **Imported-game details**: Studio generates descriptions and artwork in the background after an import. Wait for generation to finish before saving changes to those details. **Poster** and **App icon** are optional when publishing. See [Check an imported game's details](/docs/studio/open-a-project/#check-an-imported-games-details) and [Publish an imported game](/docs/studio/publish/#publish-an-imported-game).
+- **Windows app menu**: use **Open application menu** in the title bar to reach **Help → Check for Updates...**. Startup recovery can offer **Download Installer**. See [Install and update Studio](/docs/studio/install/).
+- **Winter Home**: a snowy woodland and an interactive Arctic fox are available during December, January and February. See [Winter Home](/docs/studio/settings/#winter-home).
+- **Plugin installation**: status stays visible when you leave settings and return. Wait for an installation to finish before starting another in the same project. See [Install a plugin](/docs/studio/plugins/#install-a-plugin).
+- Fixes include clearer game-creation errors, smoother game previews, and update progress closing correctly during startup recovery on Mac. See [Playtest your game](/docs/studio/playtest/) and [Update Jabali Studio](/docs/studio/install/#update-jabali-studio).
+
+## v0.30.2-beta (December 3, 2026)
+
+- **Sparks usage**: affected accounts again show usage, applicable caps and refresh information in **Plan & Billing**. Bali also recognizes more exhausted-usage errors and shows a usage-limit notice. See [Sparks and usage](/docs/studio/sparks/).
+- **Godot export settings**: adding a Windows export preserves your customized Web export settings. See [Godot projects](/docs/studio/engines/#godot-projects).
+
+## v0.30.1-beta (December 2, 2026)
+
+- **Project recovery**: opening errors offer **Reload Project**, **Report Issue** and **Back to Home**. See [A project won't open](/docs/studio/troubleshooting/#a-project-wont-open).
+- **Plugin details** open when some help sections are missing. See [What each plugin page tells you](/docs/studio/plugins/#what-each-plugin-page-tells-you).
+- A Godot preview-loading problem is fixed. See [Reload or rebuild](/docs/studio/playtest/#reload-or-rebuild).
+
 ## v0.30.0-beta (November 25, 2026)
 
 - **Import existing projects**: bring a Godot, Vite web or plain HTML game into Studio from a folder, a ZIP or TAR archive, or a Git repository that doesn't need a sign-in, then keep building with Bali. See [Import an existing project](/docs/studio/open-a-project/#import-an-existing-project).
