@@ -45,6 +45,8 @@ Godot projects give you the most built-in tooling in Studio:
 
 Scripts in Godot projects are written in GDScript. Bali understands Godot scenes and resources, so you can ask about nodes, signals and scene structure as well as code.
 
+When you add a Windows export to a Godot project, Studio preserves the Web export settings you have customized.
+
 ## Web projects
 
 Web projects use the JavaScript and TypeScript ecosystem, so Bali can bring in libraries from the npm registry when your game needs them. They come set up with:

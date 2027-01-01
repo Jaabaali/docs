@@ -15,6 +15,8 @@ Bali can create almost every kind of asset a game needs, right inside Jabali Stu
 | [Audio and speech](/docs/studio/assets/audio/) | Music, sound effects, voice lines and narration.               |
 | [3D models](/docs/studio/assets/3d-models/) | Props, environments and characters, plus rigging and animation.  |
 
+For images, current choices include **GPT Image 2.6 Flare** and **GPT Image 2.6 Sunburst**. The Nano Banana models also offer portrait and landscape presets. See [image models and sizes](/docs/studio/assets/images/#image-models).
+
 ## How asset generation works
 
 1. **Ask Bali.** For example: *"Create a pixel-art knight sprite facing right"* or *"Make 30 seconds of calm music for the main menu."*

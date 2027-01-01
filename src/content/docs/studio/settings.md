@@ -24,6 +24,26 @@ Click your avatar and choose **Settings**. On Mac, you can also choose **Jabali 
 | **Skills**     | Install, create and manage Agent Skills. See [Agent Skills](/docs/studio/skills/).                        |
 | **Logout**     | Sign out of Jabali Studio.                                                                                |
 
+### Winter Home
+
+The **Winter** theme adds a snowy woodland and an interactive Arctic fox to the home screen during December, January and February.
+
+1. Open **Settings → Appearance**.
+2. Turn on **Seasonal decorations**.
+3. Enable **Winter** under **Current seasonal themes**.
+4. Return to the home screen and select **Click to play** to control the fox.
+
+| Key | Action |
+| --- | ------ |
+| A / D or Left / Right arrow | Move |
+| S or Down arrow | Lie down |
+| W or Up arrow | Stand or jump |
+| Esc | Exit play mode |
+
+Turn off **Winter** to hide that theme, or turn off **Seasonal decorations** to hide all seasonal themes.
+
+<!-- TODO screenshot: Winter in Appearance settings and the home screen with the Arctic fox's Click to play control -->
+
 ## Project settings
 
 Open a project and click the gear icon (**Open Project Settings**) in the top-right toolbar. Project settings have two sections.

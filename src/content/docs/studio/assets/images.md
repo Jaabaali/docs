@@ -30,19 +30,21 @@ Bali can generate characters, sprites, backgrounds, items, UI elements and conce
 
 ## Image models
 
-GPT Image 2.5 Sunburst is the default. Pick a different model in **Advanced Options** when another fits the job better.
+GPT Image 2.6 Flare is the default for image generation. Pick a different **Model** in **Advanced Options** when another fits the job better.
 
 | Model                     | Good for                                                                 |
 | ------------------------- | ------------------------------------------------------------------------ |
-| **GPT Image 2.5 Sunburst**| Precise edits and careful refinement. The default.                       |
-| **GPT Image 2.5 Flare**   | Faster, everyday image creation and trying out ideas                     |
+| **GPT Image 2.6 Flare**   | Image generation and edits. The default.                                  |
+| **GPT Image 2.6 Sunburst**| An alternative for generating images and editing with reference images   |
 | **MAI Image 2.6**         | Images with text, portraits and photorealistic looks                     |
 | **MAI Image 2.6 Flash**   | A faster alternative to MAI Image 2.6 for iterating                      |
 | **FLUX.2 Pro**            | Custom sizes and repeatable results with a seed                          |
-| **Nano Banana 2 Lite**    | Fast 1024 × 1024 concepts when you want lots of variations              |
-| **Nano Banana 2** and **Nano Banana Pro** | Square 1024 × 1024 images                                |
+| **Nano Banana 2 Lite**    | Concepts and variations in square, portrait or landscape formats        |
+| **Nano Banana 2** and **Nano Banana Pro** | Images in square, portrait or landscape formats           |
 
-Older image models are under **Legacy Models**. You can still regenerate images you made with older models, and your original settings are kept.
+Older image models, including **GPT Image 2.5 Flare** and **GPT Image 2.5 Sunburst**, are under **Legacy Models**. You can still regenerate images you made with older models, and your original settings are kept.
+
+<!-- TODO screenshot: the image Model menu showing GPT Image 2.6 Flare, GPT Image 2.6 Sunburst and Legacy Models -->
 
 ### Sizes and options by model
 
@@ -50,7 +52,17 @@ Older image models are under **Legacy Models**. You can still regenerate images 
 | ---------------------- | ---------------------------------------------------------- | ------------ | ---- |
 | GPT Image and MAI Image| 1024 × 1024, 1536 × 1024 (landscape), 1024 × 1536 (portrait) | Yes        | No   |
 | FLUX.2 Pro             | Any size from 32 to 2048 pixels, in steps of 16            | Yes          | Yes  |
-| Nano Banana            | 1024 × 1024                                                | No           | No   |
+| Nano Banana            | Square, portrait and landscape presets; see below         | No           | No   |
+
+For **Nano Banana 2**, **Nano Banana 2 Lite** and **Nano Banana Pro**, choose a preset in **Size (width x height)**. The older **Nano Banana** model uses the same presets:
+
+| Orientation | Presets |
+| ----------- | ------- |
+| Square | 1024 × 1024 |
+| Portrait | 832 × 1248, 864 × 1184, 896 × 1152, 768 × 1344 |
+| Landscape | 1248 × 832, 1184 × 864, 1152 × 896, 1344 × 768, 1536 × 672 |
+
+These are requested sizes. The generated image's actual dimensions may vary.
 
 Input images can be PNG, JPG, GIF, BMP or TIFF, up to 10 MB each.
 

@@ -11,6 +11,8 @@ Jabali Studio uses a split-pane interface built for powerful game creation with 
 
 ## Interface structure
 
+On Windows, the app menu is in the title bar. Click **Open application menu** to open it. For a manual update check, choose **Help → Check for Updates...**. See [Update Jabali Studio](/docs/studio/install/#update-jabali-studio).
+
 The Studio interface has two main panes:
 
 | Pane                               | What it's for                                                          |
