@@ -1,6 +1,6 @@
 ---
 title: Playtest your game in Jabali Studio
-description: Play your game inside Jabali Studio or in its own window, check it on phone and tablet screens, read the logs, and rebuild after changes.
+description: Play your game in Jabali Studio, in your browser or in its own window, check it on phone and tablet screens, read the logs, and rebuild after changes.
 sidebar:
   label: Playtest your game
 ---
@@ -13,11 +13,20 @@ The **Preview** tab runs your game inside Studio. You can play from the start or
 
 ![Previewing a character simulation game inside Jabali Studio while Bali reports progress](../../../assets/studio/studio-preview-playtest.webp)
 
-To play in a separate window, click **Run in new window** in the toolbar.
-
 :::tip[Wait for Bali to finish]
 If you test while Bali is still editing files, you may be running a half-finished change. Wait until Bali finishes, then rebuild and test again.
 :::
+
+## Play in your browser or a separate window
+
+To test on a bigger screen while you keep building, open your game outside the **Preview** tab:
+
+- Click the gamepad button (**Run in browser**) in the toolbar to open your game in your default web browser.
+- To play in a separate Studio window instead, click the arrow next to the gamepad button and choose **Run in new window**.
+
+Both open the game's current build. In Godot projects, [rebuild](#reload-or-rebuild) first to include your latest changes.
+
+<!-- TODO screenshot: the toolbar's gamepad button with its menu open, showing Run in browser and Run in new window -->
 
 ## Check other screen sizes
 

@@ -41,7 +41,7 @@ It's probably not broken. If you test while Bali is still editing files, you may
 - Restart the app.
 - Make sure your computer meets the [system requirements](/docs/studio/install/#system-requirements).
 - If you use many large assets, try reducing their file sizes.
-- If a very long Bali conversation feels slow, click **Reset Thread** to start a fresh one.
+- If a very long Bali conversation feels slow, click **+** (**New thread**) at the top of Bali's panel to start a fresh one.
 - Make sure you're on the latest version. See [Update Jabali Studio](/docs/studio/install/#update-jabali-studio).
 
 ## Bali keeps trying the same fix

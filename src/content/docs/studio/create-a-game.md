@@ -17,6 +17,7 @@ After you [sign in](/docs/studio/sign-in/), the Studio home screen gives you sev
 | **Add design files** to your prompt     | Games you've already planned in documents, sketches or reference images    |
 | **Suggest an Idea**                     | Getting a starting prompt when you don't have one yet                      |
 | **Templates**                           | Fast game creation from a ready-made genre template                        |
+| **Import project**                      | Games you already started in Godot, as a Vite web project or in plain HTML. See [Import an existing project](/docs/studio/open-a-project/#import-an-existing-project). |
 
 Jabali Studio can also open games you created on Jabali Web or FriendJam, but it is a full game creation environment in its own right. See [Open and manage projects](/docs/studio/open-a-project/).
 
